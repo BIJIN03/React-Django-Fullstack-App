@@ -1,0 +1,9 @@
+version: 0.1
+
+# Basic configuration for deploying app in choreo
+endpoints:
+  - name: "REST API"
+    port: 8000
+    type: REST
+    networkVisibility: Public
+    context: /
